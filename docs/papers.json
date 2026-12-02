@@ -13,7 +13,7 @@
       "abstract": "Glycogen storage disease type III (GSD III) is an autosomal recessive disorder caused by deficiency of the glycogen debranching enzyme, resulting in abnormal glycogen accumulation in the liver, skeletal muscle, and heart. Although advances in dietary management have improved metabolic control and survival, progressive skeletal myopathy and cardiomyopathy remain major causes of long-term morbidity. Current approaches for monitoring disease progression rely on conventional biochemical markers, functional assessments, and imaging modalities that incompletely reflect the underlying biology of disease progression, underscoring the need for biomarkers that more directly capture tissue remodeling and metabolic adaptation. Recent advances in quantitative glycoproteomics have enabled high-resolution characterization of protein glycosylation and identified clinically informative glycoforms across numerous metabolic disorders. Among glycogen storage diseases, altered glycosylation of apolipoprotein C-III (ApoC-III) provides the strongest human evidence that defects in glycogen metabolism are associated with reproducible changes in circulating glycoproteins. Building upon this proof-of-concept, emerging insights into glycobiology, lipid metabolism, and skeletal muscle remodeling provide a biologically plausible rationale for investigating additional muscle-associated glycoproteins, including apolipoprotein E (ApoE), galectin-3, extracellular vesicle-associated glycoproteins, and other components of the skeletal muscle secretome as exploratory biomarkers of disease activity. Throughout this review, we distinguish established human evidence from mechanistically supported but unvalidated hypotheses, critically evaluate the analytical platforms available for glycoproteomic biomarker discovery, and discuss the opportunities and limitations of translating glycoform profiling into clinically useful biomarkers. Finally, we propose a translational roadmap emphasizing mechanistic studies in preclinical models, longitudinal natural history cohorts, analytical standardization, and regulatory biomarker qualification to accelerate development of biomarkers capable of monitoring disease progression and therapeutic response. Together, these advances provide a framework for integrating glycoproteomics into future clinical investigation of GSD III and for advancing glycoform-based biomarkers from biological rationale to clinical application.",
       "topic": "galectin",
       "trigger": "schedule",
-      "analyzed_at": "2026-12-01T18:09:11.812918+00:00"
+      "analyzed_at": "2026-12-02T18:09:15.869728+00:00"
     },
     {
       "pmid": "43108689",
@@ -27,7 +27,53 @@
       "has_full_text": false,
       "topic": "galectin",
       "trigger": "schedule",
-      "analyzed_at": "2026-12-01T18:09:11.812918+00:00"
+      "analyzed_at": "2026-12-02T18:09:15.869728+00:00"
+    },
+    {
+      "pmid": "43122820",
+      "title": "Gal3-driven stromal-B cell crosstalk arrests early B cell development in the inflammatory bone marrow microenvironment of systemic lupus erythematosus.",
+      "authors": "Yunan Wang, Rui Zhao, Xiuli Zhong, Zhonghui Xue, Xiaoxiao Yang, Juan Ji, Haixia Cao, Jing Li, Jiawen Wu, Zhifeng Gu, Chen Dong",
+      "journal": "Arthritis & rheumatology (Hoboken, N.J.)",
+      "pub_date": "2026 Dec 02",
+      "doi": "10.1002/art.70411",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43122820/",
+      "source_note": "PubMed abstract only (full PDF not openly available)",
+      "has_full_text": true,
+      "abstract": "Systemic lupus erythematosus (SLE) is a chronic autoimmune disease distinguished by B cell dysregulation. Although bone marrow (BM) is vital for B cell development and maturation, its contribution to SLE remains insufficiently defined. This study explores the mechanisms underlying BM B cell developmental abnormalities in SLE.\n\nSingle-cell RNA sequencing was utilized on BM cells from MRL/lpr mice to characterize B cell development and intercellular communication networks. In vitro co-culture assays assessed how BM mesenchymal stem cells (MSCs) and their exosomes affect CD34+ hematopoietic stem cell (HSC) differentiation into B cells, while in vitro/in vivo assays evaluated the effects of BM-MSC-exosomes from SLE patients (S-EXO) and healthy controls (N-EXO) on early B cells and lupus progression. Proteomics identified a key effector molecule in S-EXO, and mechanistic studies were performed to validate the underlying pathway.\n\nSingle-cell RNA sequencing showed early B cell developmental arrest and strengthened MSC-B cell interactions in lupus-prone mice. BM-MSCs inhibited B cell differentiation from CD34+ HSCs via exosomes. S-EXO impaired early B cell development. Galectin-3 (Gal3) was highly upregulated in S-EXO (n=3) compared with N-EXO (n=3), and correlated with disease activity (n=18, r=0.907, P<0.001). Gal3 impaired early B cell development through FcγRIIb/ERK signaling. Gal3 knockdown restored B cell development and alleviated lupus phenotypes in vivo, while Gal3 overexpression or recombinant Gal3 reversed these effects.\n\nOur findings demonstrate that S-EXO induce BM early B cell developmental arrest through elevated Gal3 expression, contributing to SLE pathogenesis and identifying Gal3 as a potential therapeutic target.",
+      "topic": "galectin",
+      "trigger": "schedule",
+      "analyzed_at": "2026-12-02T18:09:15.869728+00:00"
+    },
+    {
+      "pmid": "43121921",
+      "title": "Galectins in Migraine: Neuroimmune Mechanisms and Therapeutic Potential.",
+      "authors": "Yi Tao, Qingyue Jia, Yiran Wang, Wenqiang Cui, Haitao Li, Hongyun Wu",
+      "journal": "Journal of inflammation research",
+      "pub_date": "2026",
+      "doi": "10.2147/JIR.S661382",
+      "pmcid": "PMC13821095",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43121921/",
+      "source_note": "PubMed abstract only (full PDF not openly available)",
+      "has_full_text": true,
+      "abstract": "Migraine is a prevalent chronic neurologic disorder characterized by aberrant activation of the trigeminovascular system and disruption of neuroimmune homeostasis. Galectins are a family of β-galactoside-binding proteins that regulate neuroinflammation and help maintain central nervous system homeostasis. Distinct galectin subtypes may influence neuroinflammatory processes by modulating glial activation, peripheral immune cell recruitment, and inflammatory signaling. However, much of the current evidence derives from preclinical studies and from investigations of other neuroinflammatory disorders, and direct evidence of galectin involvement in migraine remains limited. This review summarizes the roles of galectins in neuroimmune regulation and their potential relevance to migraine. We also discuss the limitations of current evidence and challenges in translating these findings into migraine research and treatment. Further studies focused specifically on migraine are needed to clarify the roles of individual galectin subtypes and their potential therapeutic relevance.",
+      "topic": "galectin",
+      "trigger": "schedule",
+      "analyzed_at": "2026-12-02T18:09:15.869728+00:00"
+    },
+    {
+      "pmid": "43119194",
+      "title": "Recent advances in cardiovascular biomarker detection: Established and emerging biomarkers, detection technologies, and multi-marker strategies.",
+      "authors": "Yichao Ma, Bo Du, Junmei Hu, Zhenjiang Ding, Luqi Zhu, Zhuodan Cao, Xiaotong Liu, Yanhua Wang, Ning Zhang, Yuhong Wang, Chunrong Jin, Lizhen Gao",
+      "journal": "Clinica chimica acta; international journal of clinical chemistry",
+      "pub_date": "2026 Dec 01",
+      "doi": "10.1016/j.cca.2026.123006",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43119194/",
+      "source_note": "PubMed abstract only (full PDF not openly available)",
+      "has_full_text": true,
+      "abstract": "Cardiovascular diseases (CVDs) caused 19.8 million deaths worldwide in 2022, accounting for approximately 32% of global deaths. Biomarkers support the assessment of acute coronary syndrome (ACS), myocardial injury, and heart failure (HF), but reflect different aspects of disease. Cardiac troponins indicate myocardial injury, while high-sensitivity cardiac troponin (hs-cTn) refers to assays for cardiac troponin rather than a separate biomarker. CK-MB and myoglobin have limited roles when hs-cTn is available, whereas natriuretic peptides remain established HF markers. This review examines clinical evidence published between 2023 and 2026 on emerging biomarkers, detection technologies, and multi-biomarker strategies for diagnosis, prognosis, and treatment monitoring. A meta-analysis of 11 studies involving 2413 participants reported an area under the curve (AUC) of 0.779 for circulating miR-21 in distinguishing ACS from non-ACS controls, although heterogeneity was high (I2 = 94.23%). In 244 hemodialysis patients with left ventricular ejection fraction ≥40%, adding galectin-3 to a clinical model increased the AUC for cardiovascular death or acute HF hospitalization from 0.678 to 0.735. In 751 patients with ACS, adding GDF-15 to the GRACE 2.0 score modestly increased the C-index for long-term mortality from 0.74 to 0.76. The technologies reviewed include immunoassays, electrochemical and optical biosensors, microfluidics, molecularly imprinted sensors, and mass spectrometry. Their clinical suitability depends not only on detection limits but also on sample matrix, measuring range, precision, interference, assay time, agreement with established methods, and validation in patient cohorts. Standardization, reproducibility, cost, and independent clinical validation remain barriers to routine use.",
+      "topic": "galectin",
+      "trigger": "schedule",
+      "analyzed_at": "2026-12-02T18:09:15.869728+00:00"
     },
     {
       "pmid": "43105705",
