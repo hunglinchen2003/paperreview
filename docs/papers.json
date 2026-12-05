@@ -7,13 +7,14 @@
       "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
       "pub_date": "2026 Dec",
       "doi": "10.1002/alz71965_010071",
+      "pmcid": "PMC13837771",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43137421/",
       "source_note": "PubMed abstract only (full PDF not openly available)",
       "has_full_text": true,
       "abstract": "Immunotherapy against amyloid-ß for Alzheimer's disease (AD) has been successful and is now in clinical use in several countries. An increased understanding of the biological effects of these treatments can both support new tools for treatment monitoring, and aid in the development of new and improved immunotherapies for AD in the future.\n\n7-month-old APP NL-G-F/MAPT knock-in mice, expressing humanized APP (carrying the Swedish, Arctic and Iberian mutations) and tau were treated with weekly intraperitoneal injections of 20 mg/kg murine Lecanemab (mAb158) or 10 mL/kg PBS for either 8 or 16 weeks. Behavioural changes were investigated with the open field test and y-maze, before and after treatment. Brain tissue was analysed with single nuclei sequencing and immunohistochemistry.\n\nOverall amyloid-ß pathology was reduced by 50-60 % already after 8 weeks of mAb158 treatment (but changes in dense core plaques were more prominent at 16 weeks). Reductions in phosphorylated tau, as measured by p-tau 217 and AT-8 were seen after 16 weeks of treatment. Short-term working memory was rescued after 16, but not 8 weeks of treatment. Microglia displayed an increase of activation markers around plaques (Galectin-3, CD-68 and preliminarily Trem2), while no change or even a reduction was seen overall or in plaque-free brain areas. Single nuclei sequencing revealed transcriptional changes across several cell types and a large increase in inflammatory signalling.\n\nmAb158 treatment reduces Aß as well as tau pathology and improves behaviour in this mouse model. Effects of mAb158 on p-tau levels in brain are in line with biomarker changes seen in plasma and CSF in human patients. mAb158 treatment induces transcriptional changes not only in microglia but also other cell types such as neurons, astrocytes and oligodendrocytes. In ongoing work we further elucidate key transcriptional programs induced by mAb158, to clarify how it affects cell-cell communication and investigate proteomic changes (using the NULISA platform) in blood, brain and CSF.",
       "topic": "galectin",
       "trigger": "schedule",
-      "analyzed_at": "2026-12-04T18:11:01.418287+00:00"
+      "analyzed_at": "2026-12-05T18:08:49.007294+00:00"
     },
     {
       "pmid": "43136684",
@@ -22,13 +23,14 @@
       "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
       "pub_date": "2026 Dec",
       "doi": "10.1002/alz71965_010554",
+      "pmcid": "PMC13836875",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43136684/",
       "source_note": "PubMed abstract only (full PDF not openly available)",
       "has_full_text": true,
       "abstract": "Progranulin (PGRN) is a lysosomal protein with neuroprotective functions. Loss of PGRN is associated with the development of several neurodegenerative diseases. Heterozygous loss-of-function mutations in the progranulin (GRN) gene are one of the most common causes of Frontotemporal Dementia (FTD). The GRN rs5848 SNP is associated with an increased risk for Alzheimer's disease. However, the mechanistic link between progranulin deficiency and development of neurodegeneration remains incompletely understood. Because PGRN is expressed at different levels in neurons and microglia in the brain, we hypothesized that GRN loss induces distinct, cell type specific alterations in lipid and protein homeostasis.\n\nTo test this, we used CRISPR-Cas9 to generate isogenic human induced pluripotent stem cell (iPSC) lines with GRN heterozygous (GRN+/-) or homozygous GRN-/- pathogenic mutations. Then, we differentiated these cell lines into cortical neurons and microglia that were analyzed using TMT quantitative proteomics and LC/ESI-MS/MS lipidomics. To validate our findings, we compared our cellular proteomics datasets to human brain proteomics dataset generated from GRN-TDP-FTD(n = 14), non-GRN-TDP-FTD(n = 46) subtypes, and control cases (n = 17) (PanNDA project, FTLD cohort dataset).\n\nLipidomic analysis revealed significant triglyceride accumulation in both GRN+/- and GRN-/- microglia while GM3 gangliosides uniquely accumulated in GRN-/- microglia. In GRN-/- neurons, most gangliosides levels were decreased unlike microglia, and glycerophospholipids levels were significantly elevated in GRN+/- or GRN-/- neurons, which suggests lipidomic profile changes are cell type specific. Proteomic analysis revealed extensive lysosomal dysregulation including strong upregulation of proteins related to lysosome and lipid metabolism including GPNMB, galectin-3, cathepsin D, and TMEM106B in GRN+/- and GRN-/- microglia. Comparative proteomics network analysis revealed that a lysosomal module and a mitochondrial module were most strongly preserved in GRN-/- microglia. An immune response module was most preserved in GRN+/- microglia, indicating a gene dosage dependent remodeling of cellular pathways.\n\nOur integrative lipidomic and proteomic analysis demonstrate that GRN deficiency drives shared and unique lipid and proteomic changes in microglia and neurons. Notably, GRN-/- iPSC derived microglia recapitulate key proteomic features of human GRN-FTD brains, supporting their use as a mechanistically relevant human model for therapeutic screening in progranulin related neurodegeneration.",
       "topic": "galectin",
       "trigger": "schedule",
-      "analyzed_at": "2026-12-04T18:11:01.418287+00:00"
+      "analyzed_at": "2026-12-05T18:08:49.007294+00:00"
     },
     {
       "pmid": "43132311",
@@ -43,7 +45,37 @@
       "abstract": "Heart failure with preserved ejection fraction (HFpEF) is a heterogeneous comorbidity-driven syndrome characterized by chronic low-grade inflammation. We investigated the association between baseline plasma galectin-3-binding protein (LGALS3BP) concentrations and long-term clinical outcomes in a selected cohort of patients with HFpEF.\n\nBaseline plasma LGALS3BP concentrations were measured using ELISA in 43 patients with HFpEF. Patients were followed for a median of 32 months (interquartile range [IQR], 26-36). The primary endpoint was a composite of major adverse cardiovascular events (MACE), hospitalization for worsening heart failure, cardiovascular death, or all-cause death. Event-free survival was assessed using Kaplan-Meier analysis and the log-rank test. Cox proportional- hazards regression was used to explore the association between LGALS3BP and outcomes after adjustment for age and NT-proBNP. An internally derived threshold of 6.0 ng/mL was evaluated exploratorily, and LGALS3BP was also assessed as a continuous variable.\n\nDuring follow-up, 24 events were recorded. Cumulative event-free survival progressively decreased across increasing baseline LGALS3BP quartiles (log-rank test p < 0.001). In the multivariable Cox model, LGALS3BP concentrations above 6 ng/ml were independently associated with a higher risk of the composite endpoint, even after adjustment for baseline NT-proBNP levels and age (HR = 14; 95% CI:1.09-108; p = 0.009). The association was also statistically significant when LGALS3BP was modelled as a continuous variable (HR 1.384; CI: 1.193-1.606; p < 0.001).\n\nIn this small, single-center exploratory cohort, higher baseline plasma LGALS3BP concentrations were associated with adverse long-termclinical outcomes after adjustment for age and NT-proBNP. These findings support further investigation of LGALS3BP as a candidate prognostic biomarker but do not establish its clinical utility or a generalizable prognostic threshold. Independent validation in larger, multicentre prospective cohorts is required.",
       "topic": "galectin",
       "trigger": "schedule",
-      "analyzed_at": "2026-12-04T18:11:01.418287+00:00"
+      "analyzed_at": "2026-12-05T18:08:49.007294+00:00"
+    },
+    {
+      "pmid": "43127219",
+      "title": "[Molecular Mechanisms Underlying the Pathogenesis of Shwachman-Diamond Syndrome].",
+      "authors": "Yukihiro Sera",
+      "journal": "Yakugaku zasshi : Journal of the Pharmaceutical Society of Japan",
+      "pub_date": "2026",
+      "doi": "10.1248/yakushi.26-00143",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43127219/",
+      "source_note": "PubMed abstract only (full PDF not openly available)",
+      "has_full_text": true,
+      "abstract": "Shwachman-Diamond syndrome (SDS) is a rare congenital inherited disorder. It causes bone marrow failure characterized by neutropenia, exocrine pancreatic insufficiency, and a high risk of developing myelodysplastic syndrome and acute myeloid leukemia. Although mutations in the Shwachman-Bodian-Diamond syndrome (SBDS) gene are responsible for the majority of SDS cases, the precise molecular mechanisms linking SBDS deficiency to tissue-specific pathogenesis and leukemogenesis remain poorly understood. Our study identified critical roles for SBDS beyond its classic role in ribosome biogenesis. In patient cells, SBDS deficiency triggers the upregulation of Galectin-1, a glycan-binding protein that promotes cell aggregation and apoptosis. Using CRISPR/Cas9-generated SDS model cells, we demonstrated that SBDS deficiency elevates reactive oxygen species, triggering mitochondrial dysfunction and DNA double-strand breaks. Concurrently, we discovered that SBDS binds to the E3 ligase ring finger protein 2 at the mitotic spindle. SBDS is required for successful mitotic progression before undergoing M phase-specific degradation. SBDS deficiency compromises this regulatory mechanism, leading to premature inactivation of the spindle assembly checkpoint (SAC). This SAC impairment accelerates mitosis, leading to severe chromosomal instability, including lagging chromosomes and micronuclei. Collectively, these dual pathways-cooperative chemical and structural stresses-disrupt genome stability. This mechanism provides a compelling molecular basis for the high predisposition to hematological malignancies in patients with SDS, offering novel insights for targeted therapies.",
+      "topic": "galectin",
+      "trigger": "schedule",
+      "analyzed_at": "2026-12-05T18:08:49.007294+00:00"
+    },
+    {
+      "pmid": "43124304",
+      "title": "Diverse Coronavirus Main Protease Homologues Recognize Human Galectin-8 Resulting in Differential Processing and Immunomodulatory Consequences.",
+      "authors": "Sizhu Amelia Chen, Elena Arutyunova, Pu Chen, Sydney Demmon, Wioletta Rut, Francesco Chierici, Ling Han, Jacqueline Vincent, Howard S Young, Duong T Bui, Lara K Mahal, John S Klassen et al.",
+      "journal": "ACS infectious diseases",
+      "pub_date": "2026 Nov 25",
+      "doi": "10.1021/acsinfecdis.6c00952",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43124304/",
+      "source_note": "PubMed abstract only (full PDF not openly available)",
+      "has_full_text": true,
+      "abstract": "The coronavirus main protease (Mpro) is essential for viral replication and has emerged as an important regulator of innate immunity through the cleavage of host proteins. Previous studies demonstrated that SARS-CoV-2 Mpro-mediated cleavage of galectin-8 (Gal-8) disrupts its intracellular autophagy function and extracellular immunomodulatory activity, identifying Gal-8 as a functionally relevant host substrate. However, whether Mpro homologues from other coronaviruses similarly target Gal-8 and produce comparable functional consequences remains unknown. Here, we systematically compared Gal-8 processing by Mpro homologues from human and animal coronaviruses. We show that Gal-8 is cleaved by multiple human and bat coronavirus Mpro homologues both in vitro and in living cells, supporting Gal-8 as a physiologically relevant host substrate across diverse coronaviruses. In contrast to canonical viral substrates, Gal-8 processing varied substantially among Mpro homologues. Using biochemical and structural analyses, we demonstrated that peptide specificity is insufficient to predict cleavage of the full-length protein, highlighting the contribution of higher-order structural interactions to host substrate recognition. Functionally, Gal-8 cleavage products generated by different Mpro homologues exhibited distinct immunomodulatory activities. Notably, only the multisite cleavage pattern generated by SARS-CoV-2 Mpro markedly suppressed cytokine production, whereas Gal-8 processed by other coronavirus Mpro homologues largely retained the activity of the full-length protein. Together, these findings reveal that host substrate processing by coronavirus Mpro is substantially more diverse than viral polyprotein processing and suggests that differential processing of host immune regulators may contribute to coronavirus-specific immune modulation and disease outcomes.",
+      "topic": "galectin",
+      "trigger": "schedule",
+      "analyzed_at": "2026-12-05T18:08:49.007294+00:00"
     },
     {
       "pmid": "43127586",
