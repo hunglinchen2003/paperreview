@@ -14,22 +14,7 @@
       "abstract": "Galectin-3 (Gal-3) modulates inflammation, but its role in apical periodontitis remains unclear. We investigated Gal-3 in experimental apical periodontitis, focusing on innate immunity, lymph node responses and bone destruction. Periapical lesions were induced by mandibular first molar pulp exposure in male wild-type (WT) and Gal-3-deficient (Gal-3-/-) mice. Histological destruction was scored on days 5, 14 and 21. Myeloid cells and T-cell subsets were analyzed by flow cytometry on days 6 and 14; cytokines by ELISA on day 6, and NLRP3 and IL-1β mRNA by real-time PCR on days 2 and 5. Gal-3-/- mice showed significantly less periodontal ligament widening and alveolar bone and cementum resorption on days 14 and 21, and reduced inflammatory infiltration on day 14. On day 14, lesions contained fewer CD4+ and CD8+ T cells, IFN-γ-producing T cells and CD4+IL-17+ cells. On day 6, Gal-3 deficiency increased IL-10-producing CD11b+ and CD11c+ cells and IL-4 and IL-10 concentrations, while reducing IL-1β and IL-6. Draining lymph nodes showed reduced proinflammatory cytokines and fewer NLRP3+ and TLR2+ myeloid cells. Periapical IL-1β mRNA decreased on days 2 and 5, and NLRP3 mRNA on day 5. Gal-3 deficiency is associated with attenuated periapical inflammation and reduced histological bone destruction in this model.",
       "topic": "galectin",
       "trigger": "schedule",
-      "analyzed_at": "2026-12-15T18:12:58.121121+00:00"
-    },
-    {
-      "pmid": "43171705",
-      "title": "Autophagy activation via senescent-cell-targeting nanoliposomes: A novel strategy for promoting bone regeneration in aging.",
-      "authors": "Tingting Ma, Yiran Li, Jing Wen, Chunhong Chen, Yubao Li, Jidong Li",
-      "journal": "Biomaterials",
-      "pub_date": "2026 Dec 09",
-      "doi": "10.1016/j.biomaterials.2026.124832",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43171705/",
-      "source_note": "PubMed abstract only (full PDF not openly available)",
-      "has_full_text": true,
-      "abstract": "The accumulation of senescent cells at bone defect sites and their senescence-associated secretory phenotype (SASP) constitute a critical obstacle restricting bone regeneration in the elderly population. Current anti-aging strategies are largely centered on the clearance of senescent cells, yet such approaches do not directly restore the intracellular homeostasis of the remaining senescent cells. To address this challenge, we designed a galactosylated chitosan (GC)-modified resveratrol loaded liposome (Res-LP) nanodelivery system aimed at actively targeting senescent cells and reactivating their mitophagy. Furthermore, these functionalized liposomes were loaded onto electrospun fiber scaffolds to construct a composite delivery system (GL/PVA-CS) that integrates active senescent cell targeting with enzyme-responsive drug release properties for aging bone defect repair. In vitro experiments demonstrated that the GC/Res-LP nanoliposomes could achieve precise targeting by recognizing galectin-3, which is highly expressed on the surface of senescent cells, and specifically release Res upon stimulation by highly active senescence-associated β-galactosidase within the senescent microenvironment. Released Res not only markedly downregulated the expression of senescence markers p16 and p21, but also induced M2-type macrophage polarization and synergistically enhanced osteogenic and angiogenic effects. In vivo studies further confirmed that in a d-galactose-induced aging rat calvarial defect model, this fiber scaffold significantly enhanced local vascular regeneration and new bone formation. By harnessing mitophagy reactivation as a therapeutic entry point, this study proposes a novel bone repair strategy that targets senescent cells and reshapes their regenerative microenvironment, providing both a fresh material design rationale and theoretical support for the treatment of age-related bone defects.",
-      "topic": "galectin",
-      "trigger": "schedule",
-      "analyzed_at": "2026-12-15T18:12:58.121121+00:00"
+      "analyzed_at": "2026-12-16T18:14:23.943657+00:00"
     },
     {
       "pmid": "43190232",
@@ -40,12 +25,12 @@
       "doi": "10.70322/jrbtm.2026.10009",
       "pmcid": "PMC13869218",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43190232/",
-      "source_note": "Europe PMC full text",
+      "source_note": "PubMed abstract only (full PDF not openly available)",
       "has_full_text": true,
       "abstract": "Idiopathic pulmonary fibrosis (IPF) is defined by recurrent alveolar injury, failed epithelial regeneration, and progressive scarring of functional lung tissue. Broad immunosuppression worsens outcomes in IPF, yet selected immune states remain integral to disease biology. Human single-cell and spatial studies now identify reproducible immune states within transitional epithelial regions, fibroblastic foci, remodeled airspaces, and lymphoid aggregates, while lineage-resolved experiments show that selected immune populations can alter epithelial fate, fibroblast activation, matrix turnover, and fibrosis resolution. Here, we integrate these findings through four linked variables: developmental origin, acquired state, spatial location, and disease stage. The strongest evidence centers on monocyte-derived alveolar macrophages that persist in injured alveoli and acquire secreted phosphoprotein 1 (SPP1), triggering receptor expressed on myeloid cells 2 (TREM2), MER proto-oncogene tyrosine kinase (MERTK), galectin-3, lipid, and lysosome associated programs. Neutrophils, dendritic cells, mast cells, innate lymphoid cells, T cells, natural killer cells, B cells, and plasma cells contribute with greater context dependence and, in several cases, opposing functions during injury and repair. We also distinguish human association from experimental causation and clinical efficacy, including the failure of phase III zinpentraxin alfa and phase IIb GB0139 despite encouraging early studies. These data support a precision immunology strategy in which a defined pathogenic cell state or intercellular circuit is targeted in a biomarker-selected patient population while host defense, immune surveillance, and reparative immunity are preserved.",
       "topic": "galectin",
       "trigger": "schedule",
-      "analyzed_at": "2026-12-15T18:12:58.121121+00:00"
+      "analyzed_at": "2026-12-16T18:14:23.943657+00:00"
     },
     {
       "pmid": "43188306",
@@ -56,12 +41,12 @@
       "doi": "10.1186/s40164-026-00852-7",
       "pmcid": "PMC13866350",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43188306/",
-      "source_note": "PubMed abstract only (full PDF not openly available)",
+      "source_note": "Europe PMC full text",
       "has_full_text": true,
       "abstract": "Pancreatic ductal adenocarcinoma (PDAC) exhibits a pronounced procoagulant phenotype that drives tumor progression, immune evasion, and metastatic dissemination. Emerging evidence suggests that galectin-9, an immunomodulatory lectin, contributes to PDAC progression by promoting immune evasion and modulating the interplay between tumor and tumor microenvironment. However, its precise role in hematogenous tumor metastasis, including the interactions with circulating blood cells, platelets and neutrophils, remains elusive.\n\nGalectin-9 gene expression (LGALS9) was analyzed in metastatic PDAC cells and tissues using publicly available bulk and single-cell RNA-seq patient data, qRT-PCR, and immunofluorescence analysis. Bulk RNA sequencing and qRT-PCR on metastatic lung tissues from thrombocytopenic and control mice and tumor cell-platelet co-cultures was performed to assess platelet-dependent transcriptional changes. Computational docking and bioinformatics analyses were used to identify galectin-9-binding sites on platelet glycoprotein VI (GPVI). Galectin-9 specific platelet adhesion, procoagulant activity, chemokine induction and neutrophil recruitment and tumor cell extravasation were evaluated using different in vitro experimental settings and in vivo mouse models. RESULTS  : Tumor cell-derived galectin-9 activated platelets through GPVI-dependent signaling, inducing CypD- and TMEM16F-dependent procoagulant platelet formation. Although GPVI-deficient platelet adhesion to galectin-9 was normal, procoagulant activity was impaired. The procoagulant phenotype promoted neutrophil recruitment through direct phosphatidylserine (PS)- and fibrin-dependent interactions and indirectly by inducing tumor cell expression of the neutrophil-attracting chemokines CXCL2, CXCL10, and CCL20. Consistently, galectin-9 deficiency, platelet depletion, GPVI or CypD deficiency, or TMEM16F inhibition significantly reduced platelet procoagulant activity, neutrophil recruitment, tumor cell extravasation, and lung metastasis. Bulk RNA sequencing and qRT-PCR analysis of lung tissues from platelet-depleted mice demonstrated suppression of inflammatory and metastasis-associated transcriptional programs, while TCGA analyses revealed enrichment of inflammatory signatures and increased neutrophil infiltration in LGALS9-high human PDAC tumors.\n\nTumor cell-derived galectin-9 promotes PDAC metastasis by activating the platelet GPVI CypD-TMEM16F signaling axis, thereby inducing platelet procoagulant activity, neutrophil recruitment that facilitate early metastatic niche formation and tumor cell extravasation. Targeting the galectin-9-GPVI pathway represents a promising strategy to inhibit platelet-dependent metastatic dissemination in PDAC.",
       "topic": "galectin",
       "trigger": "schedule",
-      "analyzed_at": "2026-12-15T18:12:58.121121+00:00"
+      "analyzed_at": "2026-12-16T18:14:23.943657+00:00"
     },
     {
       "pmid": "43186408",
@@ -74,6 +59,37 @@
       "source_note": "PubMed abstract only (full PDF not openly available)",
       "has_full_text": true,
       "abstract": "Myocardial fibrosis is highly prevalent in systemic autoimmune rheumatic diseases (SARDs), particularly systemic sclerosis (SSc). Cardiac magnetic resonance imaging (CMR) and endomyocardial biopsy accurately detect fibrosis but are limited by cost and access. Circulating biomarkers may offer non-invasive detection and monitoring of muscle fibrosis, and a summary of existing evidence is warranted.\n\nA scoping review was conducted in accordance with PRISMA-ScR. PubMed, Ovid MEDLINE, EMBASE, Web of Science and Cochrane databases were searched through August 2026 for human studies evaluating associations between circulating biomarkers and cardiac or skeletal muscle fibrosis, or cardiac functional abnormalities potentially related to fibrotic involvement in SARDs. Findings were summarised descriptively.\n\nThirty-two studies were included: 31 cardiac and one skeletal muscle study. Seventeen evaluated SSc, six SLE, four idiopathic inflammatory myopathies, three rheumatoid arthritis, one antiphospholipid syndrome and one Sjögren's disease. Across studies, 64 unique biomarkers were assessed. Most were cross-sectional (17/32, 53.1%), with median sample size 44 (IQR 25-65). Cardiac involvement was assessed using CMR alone (12/31), echocardiography alone (10/31), both modalities (8/31), or echocardiography with endomyocardial biopsy (1/31). The single skeletal muscle study used MRI-based extracellular volume measurement. In SSc, natriuretic peptides and cardiac troponins were associated with CMR abnormalities across several cohorts, although findings were heterogeneous and neither marker was specific to myocardial fibrosis. Galectin-3 correlated with native T1 time and extracellular volume on CMR and with echocardiographic abnormalities, but evidence was derived from few, small cohorts. Findings for sST2 and other inflammatory, immune and extracellular-matrix biomarkers were inconsistent. Evidence outside SSc was sparse and heterogeneous. Evidence for skeletal muscle fibrosis biomarkers was minimal, with only a weak creatine kinase association reported in SSc.\n\nNo circulating biomarker is currently validated to detect or monitor progression of muscle fibrosis in SARDs. Interpretation is limited by small, predominantly cross-sectional studies, heterogeneous fibrosis definitions, and non-specific endpoints. Prospective multicentre studies, with consistent reference standards, are needed to validate existing biomarkers and identify novel methods of detecting muscle fibrosis in SARDs.",
+      "topic": "galectin",
+      "trigger": "schedule",
+      "analyzed_at": "2026-12-16T18:14:23.943657+00:00"
+    },
+    {
+      "pmid": "43139427",
+      "title": "Blood pressure trajectories in South African adolescents with perinatal HIV on antiretroviral therapy and their association with early adulthood left ventricular status.",
+      "authors": "Itai M Magodoro, Morne Kahts, Petronella Samuels, Stephen Jermy, Mathilda C Mennen, Nana Akua Asafu-Agyei, Mothabisi Nyathi, Landon Myer, Jennifer Jao, Chris T Longenecker, Markella Zanni, Mark J Siedner et al.",
+      "journal": "Open heart",
+      "pub_date": "2026 Dec 03",
+      "doi": "10.1136/openhrt-2026-004554",
+      "pmcid": "PMC13872133",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43139427/",
+      "source_note": "Europe PMC full text",
+      "has_full_text": true,
+      "abstract": "Data on childhood systolic blood pressure (SBP) and later-life cardiovascular phenotypes are sparse in sub-Saharan Africa, especially for perinatally acquired HIV (PHIV). We aimed to (1) identify distinct SBP trajectories from childhood, (2) determine their association with left ventricular (LV) structure, function and tissue in early adulthood and (3) compare trajectories with simpler metrics.\n\nSouth African children aged 9–14 years with normal baseline echocardiographic LV mass and ejection fraction had annual BP measurements for 13 years, ending with cardiovascular magnetic resonance and biomarker (N-terminal pro-B-type natriuretic peptide, galectin-3, soluble suppression of tumourigenicity 2) assessment. SBP trajectories were identified via functional principal component analysis with K-means clustering. Cumulative load (≥120 mm Hg) and time-averaged SBP were also derived. Generalised linear models adjusted for demographics and clinical factors estimated associations with LV outcomes, reporting semipartial R2 for each SBP metric.\n\nAmong 312 children (81% PHIV, median follow-up 10.8 years), three SBP trajectories emerged: low-increasing (31.2%), moderate-stable (45.2%) and high-increasing (22.4%). Compared with the low-increasing group, the high-increasing trajectory had greater LV mass and mass/volume ratio, higher prevalence of new-onset LV hypertrophy (11.4% vs 4.0%; adjusted difference 8.3% (95% CI 0.1% to 16.4%); p=0.046) and shorter LV T2 relaxation time (−1.50 ms (−2.10 to −0.92); p<0.001). Biomarkers did not differ across groups. However, time-averaged SBP explained more variance in LV outcomes than trajectory membership (semipartial R2 for mass/volume ratio: 11.8% vs 0.9%).\n\nHigher childhood longitudinal SBP was associated with adverse LV remodelling by early adulthood. Nevertheless, time-averaged SBP provided superior prediction and may be more practical for risk stratification in low-resourced settings.",
+      "topic": "galectin",
+      "trigger": "schedule",
+      "analyzed_at": "2026-12-16T18:14:23.943657+00:00"
+    },
+    {
+      "pmid": "43171705",
+      "title": "Autophagy activation via senescent-cell-targeting nanoliposomes: A novel strategy for promoting bone regeneration in aging.",
+      "authors": "Tingting Ma, Yiran Li, Jing Wen, Chunhong Chen, Yubao Li, Jidong Li",
+      "journal": "Biomaterials",
+      "pub_date": "2026 Dec 09",
+      "doi": "10.1016/j.biomaterials.2026.124832",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43171705/",
+      "source_note": "PubMed abstract only (full PDF not openly available)",
+      "has_full_text": true,
+      "abstract": "The accumulation of senescent cells at bone defect sites and their senescence-associated secretory phenotype (SASP) constitute a critical obstacle restricting bone regeneration in the elderly population. Current anti-aging strategies are largely centered on the clearance of senescent cells, yet such approaches do not directly restore the intracellular homeostasis of the remaining senescent cells. To address this challenge, we designed a galactosylated chitosan (GC)-modified resveratrol loaded liposome (Res-LP) nanodelivery system aimed at actively targeting senescent cells and reactivating their mitophagy. Furthermore, these functionalized liposomes were loaded onto electrospun fiber scaffolds to construct a composite delivery system (GL/PVA-CS) that integrates active senescent cell targeting with enzyme-responsive drug release properties for aging bone defect repair. In vitro experiments demonstrated that the GC/Res-LP nanoliposomes could achieve precise targeting by recognizing galectin-3, which is highly expressed on the surface of senescent cells, and specifically release Res upon stimulation by highly active senescence-associated β-galactosidase within the senescent microenvironment. Released Res not only markedly downregulated the expression of senescence markers p16 and p21, but also induced M2-type macrophage polarization and synergistically enhanced osteogenic and angiogenic effects. In vivo studies further confirmed that in a d-galactose-induced aging rat calvarial defect model, this fiber scaffold significantly enhanced local vascular regeneration and new bone formation. By harnessing mitophagy reactivation as a therapeutic entry point, this study proposes a novel bone repair strategy that targets senescent cells and reshapes their regenerative microenvironment, providing both a fresh material design rationale and theoretical support for the treatment of age-related bone defects.",
       "topic": "galectin",
       "trigger": "schedule",
       "analyzed_at": "2026-12-15T18:12:58.121121+00:00"
