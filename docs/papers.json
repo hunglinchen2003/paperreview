@@ -1,22 +1,6 @@
 {
   "papers": [
     {
-      "pmid": "43176422",
-      "title": "Galectin-3 Deficiency Attenuates Inflammation and Alveolar Bone Destruction in Experimental Apical Periodontitis.",
-      "authors": "Milica Djurdjevic, Aleksandar Acovic, Dragana Stanisic, Aleksandar Arsenijevic, Jelena Milovanovic, Tatjana Kanjevac, Marija Milovanovic",
-      "journal": "International journal of molecular sciences",
-      "pub_date": "2026 Dec 04",
-      "doi": "10.3390/ijms272310985",
-      "pmcid": "PMC13859591",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43176422/",
-      "source_note": "PubMed abstract only (full PDF not openly available)",
-      "has_full_text": true,
-      "abstract": "Galectin-3 (Gal-3) modulates inflammation, but its role in apical periodontitis remains unclear. We investigated Gal-3 in experimental apical periodontitis, focusing on innate immunity, lymph node responses and bone destruction. Periapical lesions were induced by mandibular first molar pulp exposure in male wild-type (WT) and Gal-3-deficient (Gal-3-/-) mice. Histological destruction was scored on days 5, 14 and 21. Myeloid cells and T-cell subsets were analyzed by flow cytometry on days 6 and 14; cytokines by ELISA on day 6, and NLRP3 and IL-1β mRNA by real-time PCR on days 2 and 5. Gal-3-/- mice showed significantly less periodontal ligament widening and alveolar bone and cementum resorption on days 14 and 21, and reduced inflammatory infiltration on day 14. On day 14, lesions contained fewer CD4+ and CD8+ T cells, IFN-γ-producing T cells and CD4+IL-17+ cells. On day 6, Gal-3 deficiency increased IL-10-producing CD11b+ and CD11c+ cells and IL-4 and IL-10 concentrations, while reducing IL-1β and IL-6. Draining lymph nodes showed reduced proinflammatory cytokines and fewer NLRP3+ and TLR2+ myeloid cells. Periapical IL-1β mRNA decreased on days 2 and 5, and NLRP3 mRNA on day 5. Gal-3 deficiency is associated with attenuated periapical inflammation and reduced histological bone destruction in this model.",
-      "topic": "galectin",
-      "trigger": "schedule",
-      "analyzed_at": "2026-12-16T18:14:23.943657+00:00"
-    },
-    {
       "pmid": "43190232",
       "title": "Immune Cell States and Maladaptive Tissue Niches in Idiopathic Pulmonary Fibrosis: From Mechanism to Precision Therapy.",
       "authors": "Kuen-You Tsai, Gang Liu",
@@ -25,12 +9,12 @@
       "doi": "10.70322/jrbtm.2026.10009",
       "pmcid": "PMC13869218",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43190232/",
-      "source_note": "PubMed abstract only (full PDF not openly available)",
+      "source_note": "Europe PMC full text",
       "has_full_text": true,
       "abstract": "Idiopathic pulmonary fibrosis (IPF) is defined by recurrent alveolar injury, failed epithelial regeneration, and progressive scarring of functional lung tissue. Broad immunosuppression worsens outcomes in IPF, yet selected immune states remain integral to disease biology. Human single-cell and spatial studies now identify reproducible immune states within transitional epithelial regions, fibroblastic foci, remodeled airspaces, and lymphoid aggregates, while lineage-resolved experiments show that selected immune populations can alter epithelial fate, fibroblast activation, matrix turnover, and fibrosis resolution. Here, we integrate these findings through four linked variables: developmental origin, acquired state, spatial location, and disease stage. The strongest evidence centers on monocyte-derived alveolar macrophages that persist in injured alveoli and acquire secreted phosphoprotein 1 (SPP1), triggering receptor expressed on myeloid cells 2 (TREM2), MER proto-oncogene tyrosine kinase (MERTK), galectin-3, lipid, and lysosome associated programs. Neutrophils, dendritic cells, mast cells, innate lymphoid cells, T cells, natural killer cells, B cells, and plasma cells contribute with greater context dependence and, in several cases, opposing functions during injury and repair. We also distinguish human association from experimental causation and clinical efficacy, including the failure of phase III zinpentraxin alfa and phase IIb GB0139 despite encouraging early studies. These data support a precision immunology strategy in which a defined pathogenic cell state or intercellular circuit is targeted in a biomarker-selected patient population while host defense, immune surveillance, and reparative immunity are preserved.",
       "topic": "galectin",
       "trigger": "schedule",
-      "analyzed_at": "2026-12-16T18:14:23.943657+00:00"
+      "analyzed_at": "2026-12-17T18:10:36.711138+00:00"
     },
     {
       "pmid": "43188306",
@@ -41,12 +25,12 @@
       "doi": "10.1186/s40164-026-00852-7",
       "pmcid": "PMC13866350",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43188306/",
-      "source_note": "Europe PMC full text",
+      "source_note": "PubMed abstract only (full PDF not openly available)",
       "has_full_text": true,
       "abstract": "Pancreatic ductal adenocarcinoma (PDAC) exhibits a pronounced procoagulant phenotype that drives tumor progression, immune evasion, and metastatic dissemination. Emerging evidence suggests that galectin-9, an immunomodulatory lectin, contributes to PDAC progression by promoting immune evasion and modulating the interplay between tumor and tumor microenvironment. However, its precise role in hematogenous tumor metastasis, including the interactions with circulating blood cells, platelets and neutrophils, remains elusive.\n\nGalectin-9 gene expression (LGALS9) was analyzed in metastatic PDAC cells and tissues using publicly available bulk and single-cell RNA-seq patient data, qRT-PCR, and immunofluorescence analysis. Bulk RNA sequencing and qRT-PCR on metastatic lung tissues from thrombocytopenic and control mice and tumor cell-platelet co-cultures was performed to assess platelet-dependent transcriptional changes. Computational docking and bioinformatics analyses were used to identify galectin-9-binding sites on platelet glycoprotein VI (GPVI). Galectin-9 specific platelet adhesion, procoagulant activity, chemokine induction and neutrophil recruitment and tumor cell extravasation were evaluated using different in vitro experimental settings and in vivo mouse models. RESULTS  : Tumor cell-derived galectin-9 activated platelets through GPVI-dependent signaling, inducing CypD- and TMEM16F-dependent procoagulant platelet formation. Although GPVI-deficient platelet adhesion to galectin-9 was normal, procoagulant activity was impaired. The procoagulant phenotype promoted neutrophil recruitment through direct phosphatidylserine (PS)- and fibrin-dependent interactions and indirectly by inducing tumor cell expression of the neutrophil-attracting chemokines CXCL2, CXCL10, and CCL20. Consistently, galectin-9 deficiency, platelet depletion, GPVI or CypD deficiency, or TMEM16F inhibition significantly reduced platelet procoagulant activity, neutrophil recruitment, tumor cell extravasation, and lung metastasis. Bulk RNA sequencing and qRT-PCR analysis of lung tissues from platelet-depleted mice demonstrated suppression of inflammatory and metastasis-associated transcriptional programs, while TCGA analyses revealed enrichment of inflammatory signatures and increased neutrophil infiltration in LGALS9-high human PDAC tumors.\n\nTumor cell-derived galectin-9 promotes PDAC metastasis by activating the platelet GPVI CypD-TMEM16F signaling axis, thereby inducing platelet procoagulant activity, neutrophil recruitment that facilitate early metastatic niche formation and tumor cell extravasation. Targeting the galectin-9-GPVI pathway represents a promising strategy to inhibit platelet-dependent metastatic dissemination in PDAC.",
       "topic": "galectin",
       "trigger": "schedule",
-      "analyzed_at": "2026-12-16T18:14:23.943657+00:00"
+      "analyzed_at": "2026-12-17T18:10:36.711138+00:00"
     },
     {
       "pmid": "43186408",
@@ -59,6 +43,52 @@
       "source_note": "PubMed abstract only (full PDF not openly available)",
       "has_full_text": true,
       "abstract": "Myocardial fibrosis is highly prevalent in systemic autoimmune rheumatic diseases (SARDs), particularly systemic sclerosis (SSc). Cardiac magnetic resonance imaging (CMR) and endomyocardial biopsy accurately detect fibrosis but are limited by cost and access. Circulating biomarkers may offer non-invasive detection and monitoring of muscle fibrosis, and a summary of existing evidence is warranted.\n\nA scoping review was conducted in accordance with PRISMA-ScR. PubMed, Ovid MEDLINE, EMBASE, Web of Science and Cochrane databases were searched through August 2026 for human studies evaluating associations between circulating biomarkers and cardiac or skeletal muscle fibrosis, or cardiac functional abnormalities potentially related to fibrotic involvement in SARDs. Findings were summarised descriptively.\n\nThirty-two studies were included: 31 cardiac and one skeletal muscle study. Seventeen evaluated SSc, six SLE, four idiopathic inflammatory myopathies, three rheumatoid arthritis, one antiphospholipid syndrome and one Sjögren's disease. Across studies, 64 unique biomarkers were assessed. Most were cross-sectional (17/32, 53.1%), with median sample size 44 (IQR 25-65). Cardiac involvement was assessed using CMR alone (12/31), echocardiography alone (10/31), both modalities (8/31), or echocardiography with endomyocardial biopsy (1/31). The single skeletal muscle study used MRI-based extracellular volume measurement. In SSc, natriuretic peptides and cardiac troponins were associated with CMR abnormalities across several cohorts, although findings were heterogeneous and neither marker was specific to myocardial fibrosis. Galectin-3 correlated with native T1 time and extracellular volume on CMR and with echocardiographic abnormalities, but evidence was derived from few, small cohorts. Findings for sST2 and other inflammatory, immune and extracellular-matrix biomarkers were inconsistent. Evidence outside SSc was sparse and heterogeneous. Evidence for skeletal muscle fibrosis biomarkers was minimal, with only a weak creatine kinase association reported in SSc.\n\nNo circulating biomarker is currently validated to detect or monitor progression of muscle fibrosis in SARDs. Interpretation is limited by small, predominantly cross-sectional studies, heterogeneous fibrosis definitions, and non-specific endpoints. Prospective multicentre studies, with consistent reference standards, are needed to validate existing biomarkers and identify novel methods of detecting muscle fibrosis in SARDs.",
+      "topic": "galectin",
+      "trigger": "schedule",
+      "analyzed_at": "2026-12-17T18:10:36.711138+00:00"
+    },
+    {
+      "pmid": "43198775",
+      "title": "SIRT2 facilitates clear cell renal cell carcinoma progression through IRF1 stabilization and Galectin-9 transcriptional activation.",
+      "authors": "Na Li, Zhonghao Li, Houyu Zhu, Bingjin Hu, Xia Wu, Huijun Jia, Jincheng Song, Zhaolin Sun, Peng Chu",
+      "journal": "Life sciences",
+      "pub_date": "2026 Dec 16",
+      "doi": "10.1016/j.lfs.2026.124846",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43198775/",
+      "source_note": "PubMed abstract only (full PDF not openly available)",
+      "has_full_text": true,
+      "abstract": "Clear cell renal cell carcinoma (ccRCC) is characterized by extensive transcriptional and post-translational dysregulation, yet the molecular circuits driving its progression and metastasis remain incompletely understood. Here, we identify a SIRT2-IRF1-Galectin-9 axis that promotes ccRCC malignancy. Integrated analyses of TCGA datasets revealed that SIRT2 and Galectin-9/LGALS9 are both upregulated in ccRCC and positively correlated. CRISPR-Cas9-mediated SIRT2 knockout markedly reduced Galectin-9 expression at both mRNA and protein levels, indicating that SIRT2 regulates Galectin-9 transcriptionally. Mechanistically, SIRT2 physically associates with interferon regulatory factor 1 (IRF1) and deacetylates IRF1, thereby suppressing its ubiquitination and proteasomal degradation. Stabilized IRF1 subsequently enhances Galectin-9 transcription, whereas IRF1 overexpression restores Galectin-9 expression in SIRT2-deficient ccRCC cells. Functionally, SIRT2 ablation significantly impaired ccRCC cell proliferation, migration, and invasion, while Galectin-9 re-expression largely reversed these effects. In subcutaneous tumor and experimental lung metastasis models, SIRT2 deficiency suppressed tumor growth and pulmonary metastatic colonization, accompanied by enhanced T-cell infiltration and CD8+ T-cell effector activity. Immunohistochemical analysis of 76 human ccRCC specimens further confirmed elevated SIRT2, IRF1, and Galectin-9 expression in tumors and significant positive correlations among these proteins. Collectively, our findings reveal a post-translational mechanism by which SIRT2 stabilizes IRF1 to sustain Galectin-9 transcription, establishing the SIRT2-IRF1-Galectin-9 axis as a clinically relevant driver of ccRCC progression.",
+      "topic": "galectin",
+      "trigger": "schedule",
+      "analyzed_at": "2026-12-17T18:10:36.711138+00:00"
+    },
+    {
+      "pmid": "43197890",
+      "title": "The relationship between galectins and damaged lysosomes: from glycan sensing to the coordination of cellular responses.",
+      "authors": "Yu-Hsien Hung, Nicholas Ty Le, Ian-Paolo Pascual Marquez, Tzu-Han Lo, Fu-Tong Liu",
+      "journal": "Glycobiology",
+      "pub_date": "2026 Dec 16",
+      "doi": "10.1093/glycob/cwag117",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43197890/",
+      "source_note": "PubMed abstract only (full PDF not openly available)",
+      "has_full_text": true,
+      "abstract": "Lysosomes are essential for macromolecule degradation, nutrient recycling, metabolic signaling, and adaptation to cellular stress. Diverse chemical, physical, and biological stressors induce lysosomal membrane permeabilization, thereby exposing luminal glycans to the cytosol. These glycans are recognized by cytosolic galectins, which are a family of β-galactoside-binding lectins that can function as sensors of lysosomal damage. When lysosomal damage persists, the leakage of hydrolases, ions, and redox-active iron into the cytosol promotes inflammatory signaling and multiple forms of cell death. Consequently, cells engage in coordinated responses, including membrane repair, selective removal of damaged lysosomes, lysosomal biogenesis, and metabolic adaptation. Notably, individual galectins have distinct functions in these responses. Specifically, galectin-3 contributes to lysosomal repair and autophagic clearance, galectin-8 regulates selective autophagy and mTORC1 (mechanistic target of rapamycin complex 1) signaling, and galectin-9 promotes AMPK (adenosine monophosphate-activated protein kinase)-dependent metabolic adaptation. The dysregulation of these responses may influence inflammation, infection, cancer, neurodegeneration, and other diseases associated with impaired lysosomal homeostasis. Therefore, this review summarizes the mechanisms underlying galectin-mediated lysosomal damage sensing and discusses their roles in lysosomal quality control, cellular stress responses, and disease pathogenesis.",
+      "topic": "galectin",
+      "trigger": "schedule",
+      "analyzed_at": "2026-12-17T18:10:36.711138+00:00"
+    },
+    {
+      "pmid": "43176422",
+      "title": "Galectin-3 Deficiency Attenuates Inflammation and Alveolar Bone Destruction in Experimental Apical Periodontitis.",
+      "authors": "Milica Djurdjevic, Aleksandar Acovic, Dragana Stanisic, Aleksandar Arsenijevic, Jelena Milovanovic, Tatjana Kanjevac, Marija Milovanovic",
+      "journal": "International journal of molecular sciences",
+      "pub_date": "2026 Dec 04",
+      "doi": "10.3390/ijms272310985",
+      "pmcid": "PMC13859591",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43176422/",
+      "source_note": "PubMed abstract only (full PDF not openly available)",
+      "has_full_text": true,
+      "abstract": "Galectin-3 (Gal-3) modulates inflammation, but its role in apical periodontitis remains unclear. We investigated Gal-3 in experimental apical periodontitis, focusing on innate immunity, lymph node responses and bone destruction. Periapical lesions were induced by mandibular first molar pulp exposure in male wild-type (WT) and Gal-3-deficient (Gal-3-/-) mice. Histological destruction was scored on days 5, 14 and 21. Myeloid cells and T-cell subsets were analyzed by flow cytometry on days 6 and 14; cytokines by ELISA on day 6, and NLRP3 and IL-1β mRNA by real-time PCR on days 2 and 5. Gal-3-/- mice showed significantly less periodontal ligament widening and alveolar bone and cementum resorption on days 14 and 21, and reduced inflammatory infiltration on day 14. On day 14, lesions contained fewer CD4+ and CD8+ T cells, IFN-γ-producing T cells and CD4+IL-17+ cells. On day 6, Gal-3 deficiency increased IL-10-producing CD11b+ and CD11c+ cells and IL-4 and IL-10 concentrations, while reducing IL-1β and IL-6. Draining lymph nodes showed reduced proinflammatory cytokines and fewer NLRP3+ and TLR2+ myeloid cells. Periapical IL-1β mRNA decreased on days 2 and 5, and NLRP3 mRNA on day 5. Gal-3 deficiency is associated with attenuated periapical inflammation and reduced histological bone destruction in this model.",
       "topic": "galectin",
       "trigger": "schedule",
       "analyzed_at": "2026-12-16T18:14:23.943657+00:00"
