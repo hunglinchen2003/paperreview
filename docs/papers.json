@@ -13,7 +13,7 @@
       "abstract": "Clear cell renal cell carcinoma (ccRCC) is characterized by extensive transcriptional and post-translational dysregulation, yet the molecular circuits driving its progression and metastasis remain incompletely understood. Here, we identify a SIRT2-IRF1-Galectin-9 axis that promotes ccRCC malignancy. Integrated analyses of TCGA datasets revealed that SIRT2 and Galectin-9/LGALS9 are both upregulated in ccRCC and positively correlated. CRISPR-Cas9-mediated SIRT2 knockout markedly reduced Galectin-9 expression at both mRNA and protein levels, indicating that SIRT2 regulates Galectin-9 transcriptionally. Mechanistically, SIRT2 physically associates with interferon regulatory factor 1 (IRF1) and deacetylates IRF1, thereby suppressing its ubiquitination and proteasomal degradation. Stabilized IRF1 subsequently enhances Galectin-9 transcription, whereas IRF1 overexpression restores Galectin-9 expression in SIRT2-deficient ccRCC cells. Functionally, SIRT2 ablation significantly impaired ccRCC cell proliferation, migration, and invasion, while Galectin-9 re-expression largely reversed these effects. In subcutaneous tumor and experimental lung metastasis models, SIRT2 deficiency suppressed tumor growth and pulmonary metastatic colonization, accompanied by enhanced T-cell infiltration and CD8+ T-cell effector activity. Immunohistochemical analysis of 76 human ccRCC specimens further confirmed elevated SIRT2, IRF1, and Galectin-9 expression in tumors and significant positive correlations among these proteins. Collectively, our findings reveal a post-translational mechanism by which SIRT2 stabilizes IRF1 to sustain Galectin-9 transcription, establishing the SIRT2-IRF1-Galectin-9 axis as a clinically relevant driver of ccRCC progression.",
       "topic": "galectin",
       "trigger": "schedule",
-      "analyzed_at": "2026-12-20T18:09:40.620964+00:00"
+      "analyzed_at": "2026-12-21T18:10:00.981416+00:00"
     },
     {
       "pmid": "43197890",
@@ -28,7 +28,7 @@
       "abstract": "Lysosomes are essential for macromolecule degradation, nutrient recycling, metabolic signaling, and adaptation to cellular stress. Diverse chemical, physical, and biological stressors induce lysosomal membrane permeabilization, thereby exposing luminal glycans to the cytosol. These glycans are recognized by cytosolic galectins, which are a family of β-galactoside-binding lectins that can function as sensors of lysosomal damage. When lysosomal damage persists, the leakage of hydrolases, ions, and redox-active iron into the cytosol promotes inflammatory signaling and multiple forms of cell death. Consequently, cells engage in coordinated responses, including membrane repair, selective removal of damaged lysosomes, lysosomal biogenesis, and metabolic adaptation. Notably, individual galectins have distinct functions in these responses. Specifically, galectin-3 contributes to lysosomal repair and autophagic clearance, galectin-8 regulates selective autophagy and mTORC1 (mechanistic target of rapamycin complex 1) signaling, and galectin-9 promotes AMPK (adenosine monophosphate-activated protein kinase)-dependent metabolic adaptation. The dysregulation of these responses may influence inflammation, infection, cancer, neurodegeneration, and other diseases associated with impaired lysosomal homeostasis. Therefore, this review summarizes the mechanisms underlying galectin-mediated lysosomal damage sensing and discusses their roles in lysosomal quality control, cellular stress responses, and disease pathogenesis.",
       "topic": "galectin",
       "trigger": "schedule",
-      "analyzed_at": "2026-12-20T18:09:40.620964+00:00"
+      "analyzed_at": "2026-12-21T18:10:00.981416+00:00"
     },
     {
       "pmid": "43208952",
@@ -43,7 +43,39 @@
       "abstract": "BackgroundGalectin-1, encoded by LGALS1, regulates tumor-stroma interactions, immune responses, angiogenesis, and extracellular matrix remodeling. However, its molecular and clinical relevance may differ substantially among cancer types. We aimed to identify recurrent and cancer-specific patterns of LGALS1 dysregulation across human malignancies.MethodsWe integrated transcriptomic, DNA methylation, and clinical data from The Cancer Genome Atlas (TCGA), protein data from the Clinical Proteomic Tumor Analysis Consortium (CPTAC), and publicly available single-cell RNA-sequencing datasets. Tumor-versus-normal differences in LGALS1 transcript expression were evaluated. CIBERSORT and MIXTURE were used as independent computational deconvolution algorithms to estimate immune-cell fractions from bulk RNA-seq data, whereas EPIC was used to estimate cancer-associated fibroblast and endothelial-cell fractions. Overall survival was evaluated across 28 eligible TCGA cohorts using cancer-specific expression cutoffs and Cox models with and without adjustment for ABSOLUTE tumor purity. Promoter-methylation survival associations were evaluated using maximally selected rank statistics and Benjamini-Hochberg correction.ResultsLGALS1 transcript expression differed significantly between tumor and normal tissues in 11 of 18 eligible cancers, with both increased and decreased expression depending on tumor type. Galectin-1 protein abundance and promoter methylation showed similarly heterogeneous patterns. Across 12 TCGA cohorts comprising 4193 tumors, associations between LGALS1 and inferred immune-cell fractions varied among cancer types and deconvolution methods. In contrast, LGALS1 expression was positively associated with inferred cancer-associated fibroblast fractions in every evaluated cohort. Single-cell data also localized substantial LGALS1 expression to fibroblast, myofibroblast, endothelial, and other stromal populations. Survival associations were heterogeneous across cancers, and adjustment for tumor purity did not reverse their direction, although some cohort-specific estimates changed. Promoter methylation remained significantly associated with survival only in lower-grade glioma after multiple-testing correction. High-LGALS1 tumors frequently showed transcriptional programs related to extracellular matrix organization and stromal remodeling.ConclusionsLGALS1 does not show a uniform pan-cancer molecular or prognostic pattern. Its most recurrent feature is its association with fibroblast-rich tumor states, whereas its immune and clinical associations remain cancer dependent.",
       "topic": "galectin",
       "trigger": "schedule",
-      "analyzed_at": "2026-12-20T18:09:40.620964+00:00"
+      "analyzed_at": "2026-12-21T18:10:00.981416+00:00"
+    },
+    {
+      "pmid": "43214763",
+      "title": "Multimodal rewiring exposes candidate therapeutic nodes in the metabolic-epigenetic axis of IKZF1-altered leukemia.",
+      "authors": "Judith Hounjet, Paulien Verstraete, Anais Sánchez Castillo, Kim G Savelkouls, Michiel Vandenbosch, Ronny Mohren, Kim De Keersmaecker, Kim R Kampen",
+      "journal": "iScience",
+      "pub_date": "2027 Jan 18",
+      "doi": "10.1016/j.isci.2026.118493",
+      "pmcid": "PMC13885050",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43214763/",
+      "source_note": "Europe PMC full text",
+      "has_full_text": true,
+      "abstract": "The most common pediatric cancer, also affecting adults is acute lymphoblastic leukemia (ALL). Treatment-related toxicity and relapses remain major clinical challenges, particularly in Ikaros-defective leukemias, requiring detailed biological insights. We performed multi-omics profiling to define Ikaros loss consequences in leukemic cells. Characterization of Ikaros knockdown displayed elevated serine/glycine metabolism to feed into downstream glutathione and uridine diphosphate (UDP) biosynthesis, alongside increased phosphatidylserine lipid species. The latter being immune suppressive assisted by transcriptional induction of LGALS1/galectin-1. Enhanced availability of cardiolipins supported an increase in smaller mitochondria and densely packed vesicles. Furthermore, elevated TET2-associated global DNA demethylation (∼40%) highlights IGF2BP3/HDAC3 plasticity to maintain RNA/DNA integrity. This overall metabolic drift facilitated antioxidant capacity, nucleotide biosynthesis, DNA integrity, membrane remodeling, and immune evasion in IKZF1-deficient cancer cells. Coordinated metabolic leukemia reprogramming defined candidate metabolic and epigenetic vulnerabilities that warrant further functional pre-clinical validation in IKZF1-deficient leukemias and beyond.",
+      "topic": "galectin",
+      "trigger": "schedule",
+      "analyzed_at": "2026-12-21T18:10:00.981416+00:00"
+    },
+    {
+      "pmid": "43218629",
+      "title": "Computational design of multi-objective optimized peptide disrupting Tim-3 galectin9 checkpoint.",
+      "authors": "Huihui Yan, Jiayi Chen, Weijia Yang, Yiwen Zhang, Buyong Ma, Ping Huang, Minghua Ge",
+      "journal": "NPJ digital medicine",
+      "pub_date": "2026 Aug 05",
+      "doi": "10.1038/s41746-026-03059-6",
+      "pmcid": "7804459",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43218629/",
+      "source_note": "Europe PMC full text",
+      "has_full_text": true,
+      "abstract": "T cell exhaustion remains a major obstacle to effective cancer immunotherapy. The immune checkpoint TIM-3 is a key driver of this dysfunction. Although blocking the TIM-3/Galectin-9 interaction holds therapeutic promise, clinical translation has been limited by tumor immune evasion mechanisms. Here, we developed a multi-constraint peptide generation algorithm that integrates electrostatic, hydrophobic, solvent accessibility, hydrogen bonding, volume, and polarity matching as key affinity determinants. Candidates achieving high composite scores are then subjected to molecular docking to evaluate binding poses and binding energies against the TIM-3 receptor pocket. Top-ranked candidates from docking subsequently undergo molecular dynamics simulations to assess binding stability and conformational fidelity. Ten candidate peptides were synthesized via solid-phase methods. Among them, the lead peptide AT3P19 effectively disrupted the TIM-3/Galectin-9 axis and restored CD8⁺ T cell function, as evidenced by increased production of IFN‑γ, IL‑2, and TNF‑α along with reduced apoptosis. To democratize this approach, we established an open web platform (MCSE, https://slb.hospitalstar.com:7008 ) that implements the full algorithm, enabling users to perform de novo peptide design and evaluation for immune checkpoint targets. This work establishes a physicochemical framework for rational design of immune checkpoint modulators, paving the way for next-generation peptide-based immunotherapies.",
+      "topic": "galectin",
+      "trigger": "schedule",
+      "analyzed_at": "2026-12-21T18:10:00.981416+00:00"
     },
     {
       "pmid": "43213125",
@@ -57,22 +89,6 @@
       "source_note": "PubMed abstract only (full PDF not openly available)",
       "has_full_text": true,
       "abstract": "Lecanemab is a newly approved disease-modifying therapy for Alzheimer's disease (AD). However, its longitudinal molecular effects, particularly on proteomic, metabolomic, and gut microbiome profiles, remain incompletely understood.\n\nThis study enrolled 15 patients with AD and 20 age- and sex-matched healthy controls (HC). All participants underwent Aβ PET-CT and were diagnosed according to the NIA-AA criteria. Plasma, urine, and fecal samples were collected from both groups at baseline. AD patients additionally underwent repeat sampling after 6 months of standardized lecanemab therapy (10 mg/kg, biweekly). Untargeted proteomic profiling of plasma and urine was performed using a data-independent acquisition (DIA) pipeline. Untargeted metabolomics of plasma, urine, and feces was conducted. Shotgun metagenomic sequencing was performed on fecal samples to characterize gut microbiota composition.\n\nCross-sectional plasma proteomic analyses identified 315 proteins (63 elevated and 252 reduced in AD) and 105 metabolites (38 elevated and 67 reduced in AD) that differed significantly between AD patients and HC at baseline (PFDR < 0.05). Longitudinal analyses revealed 17 proteins and 12 metabolites in plasma that showed partial or complete normalization following lecanemab treatment. Treatment-responsive proteins that were reduced in AD and increased after therapy (e.g., SLIT2) were enriched in membrane trafficking, vesicle fusion, and neuronal wiring/guidance pathways, whereas proteins elevated in AD and reduced after treatment (e.g., AP4M1) were predominantly associated with endosomal-lysosomal systems. In urine proteomics, multiple immunoglobulin light-chain fragments (including IGLV and IGKV variants) were reduced in AD compared with HC but consistently increased after 6 months of lecanemab treatment, suggesting partial normalization of AD-associated immune alterations. Conversely, several proteins elevated in AD at baseline, such as Fibulin-1, Galectin-3-binding protein, and Ig-related proteins, declined following treatment, mirroring plasma trends. Metabolomic profiling further identified 162 treatment-responsive metabolites in urine and 212 in feces. Concurrently, significant alterations in gut microbiome composition were observed.\n\nThis multi-omics longitudinal study provides evidence that lecanemab therapy is associated with coordinated proteomic, metabolomic, and gut microbiome remodeling in AD patients. These findings highlight treatment-responsive molecular pathways beyond amyloid clearance and offer a systems-level view of biological changes accompanying lecanemab therapy in a real-world clinical cohort.",
-      "topic": "galectin",
-      "trigger": "schedule",
-      "analyzed_at": "2026-12-20T18:09:40.620964+00:00"
-    },
-    {
-      "pmid": "43214763",
-      "title": "Multimodal rewiring exposes candidate therapeutic nodes in the metabolic-epigenetic axis of IKZF1-altered leukemia.",
-      "authors": "Judith Hounjet, Paulien Verstraete, Anais Sánchez Castillo, Kim G Savelkouls, Michiel Vandenbosch, Ronny Mohren, Kim De Keersmaecker, Kim R Kampen",
-      "journal": "iScience",
-      "pub_date": "2027 Jan 18",
-      "doi": "10.1016/j.isci.2026.118493",
-      "pmcid": "PMC13885050",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43214763/",
-      "source_note": "PubMed abstract only (full PDF not openly available)",
-      "has_full_text": true,
-      "abstract": "The most common pediatric cancer, also affecting adults is acute lymphoblastic leukemia (ALL). Treatment-related toxicity and relapses remain major clinical challenges, particularly in Ikaros-defective leukemias, requiring detailed biological insights. We performed multi-omics profiling to define Ikaros loss consequences in leukemic cells. Characterization of Ikaros knockdown displayed elevated serine/glycine metabolism to feed into downstream glutathione and uridine diphosphate (UDP) biosynthesis, alongside increased phosphatidylserine lipid species. The latter being immune suppressive assisted by transcriptional induction of LGALS1/galectin-1. Enhanced availability of cardiolipins supported an increase in smaller mitochondria and densely packed vesicles. Furthermore, elevated TET2-associated global DNA demethylation (∼40%) highlights IGF2BP3/HDAC3 plasticity to maintain RNA/DNA integrity. This overall metabolic drift facilitated antioxidant capacity, nucleotide biosynthesis, DNA integrity, membrane remodeling, and immune evasion in IKZF1-deficient cancer cells. Coordinated metabolic leukemia reprogramming defined candidate metabolic and epigenetic vulnerabilities that warrant further functional pre-clinical validation in IKZF1-deficient leukemias and beyond.",
       "topic": "galectin",
       "trigger": "schedule",
       "analyzed_at": "2026-12-20T18:09:40.620964+00:00"
