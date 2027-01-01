@@ -14,7 +14,7 @@
       "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is an aggressive malignancy and the discovery of markers that enable the detection of cancer in asymptomatic patients may facilitate earlier and more effective treatment. Data indicate that exosomal biomarkers may contribute to earlier detection of PDAC. Exosomes are extracellular vesicles released by most cell types, including PDAC cells, and they mediate communication between tumor cells and their microenvironment through various proteins. Candidate exosomal markers proposed for PDAC include insulin-like growth factor (IGF) axis proteins, in particular insulin-like growth factor-binding protein 3 (IGFBP-3), migration inhibitory factor (MIF), adrenomedullin (ADM), autoantibodies against pyruvate kinase M2 isoform (PKM2) and galectin-3-binding protein (LGALS3BP), lipocalin-2 (LCN2) and galectin 3 (Gal-3) None of these has so far bevalidated prospectively, and the evidence behind each differs in sample type, cohort size and degree of analytical standardization. Insulin resistance and diabetes may increase a considerable risk for developing pancreatic cancer. Both metabolic states are associated with elevated levels of IGFBP-3. Exosomal MIF triggers metastases in the liver and may be seen as a prognostic marker for pancreatic cancer progression. In PDAC, ADM is over-expressed and could be used as a tumor biomarker. Proteins such as autoantibodies against PKM2 and LGALS3BP indicate poor prognosis in patients with PDAC and could be potential factors contributing to tumor growth. LCN2 acts within the tumor microenvironment and is correlated with obesity, inflammation, and PDAC development. Galectin-3 is modulated by microenvironmental factors and may play a pivotal role in the adaptive mechanisms of PDAC cells when confronted with extreme environmental stressors.",
       "topic": "galectin",
       "trigger": "schedule",
-      "analyzed_at": "2026-12-31T18:11:20.430927+00:00"
+      "analyzed_at": "2027-01-01T18:10:21.392043+00:00"
     },
     {
       "pmid": "43254731",
@@ -30,7 +30,7 @@
       "abstract": "Customizable surface modifications of extracellular vesicles (EVs) hold promise for tissue-specific targeting, yet how glycosylation on EV scaffold proteins governs tropism remains poorly understood. This study demonstrates that Lamp2B-engineered EVs (EVsLamp2B), produced from HEK293F cells stably expressing Lamp2B, show markedly enriched accumulation in the uterus relative to control EVs in mice, with pronounced deposition in endometrial stromal cells (ESCs). Integrated bioinformatic and functional studies reveal that galectin-1, a lectin abundantly expressed on ESCs, acts as a key receptor mediating this uterine enrichment. Using advanced N-glycoproteomics, it is discovered that Lamp2B on these EVs is decorated with N-Acetyllactosamine (LacNAc)-terminated N-glycans, which act as high-affinity motifs for galectin-1, providing a molecular basis for glycan-dependent uterine enrichment. It is further shown that ST6GAL1-mediated α2,6-sialylation of these LacNAc motifs on EV-associated Lamp2B disrupts ESC uptake and uterine accumulation by blocking galectin-1 binding. Repeated systemic administration of EVsLamp2B does not elicit detectable toxicity in mice, and loading these EVs with Igf1-targeting siRNA achieves efficient gene silencing in the uterine endometrium, supporting their biocompatibility and therapeutic utility. These findings uncover a glycosylation-dependent mechanism governing engineered EV tropism and provide a proof-of-concept platform for targeted uterine therapies.",
       "topic": "galectin",
       "trigger": "schedule",
-      "analyzed_at": "2026-12-31T18:11:20.430927+00:00"
+      "analyzed_at": "2027-01-01T18:10:21.392043+00:00"
     },
     {
       "pmid": "43254481",
@@ -45,21 +45,7 @@
       "abstract": "Galectin-9, a ligand of the immune checkpoint receptor T-cell immunoglobulin and mucin-domain containing-3 (TIM-3), exerts both immunoregulatory and direct antitumor activities, and its prognostic value in colorectal cancer (CRC) remains controversial. Oncogenic KRAS (KRAS proto-oncogene, GTPase) reshapes the tumor immune microenvironment, but its relationship with Galectin-9 has not been examined.\n\nTumor Galectin-9 expression was evaluated by immunohistochemistry on a tissue microarray (TMA) from patients with CRC (N=169). The associations with clinicopathological features, KRAS status, tumor-infiltrating immune cells and survival were analyzed. The messenger ribonucleic acid (mRNA) level of LGALS9, which encodes Galectin-9, was examined according to KRAS allele in The Cancer Genome Atlas (TCGA) PanCancer Atlas cohort (N=526).\n\nHigh Galectin-9 expression was associated with KRAS mutation (57.7% vs. 33.0%, p=0.001; adjusted odds ratio=2.86, p=0.001) but not with other clinicopathological features. Tumor Galectin-9 was higher in KRAS-G12D and G13D tumors than in KRAS wild-type tumors. In the TCGA CRC database, LGALS9 expression was selectively increased in KRAS-G12D tumors (p=0.007; non-hypermutated tumors, p=0.002) and remained associated after adjustment for interferon (IFN)-γ and immune-cell gene signatures. However, tumor Galectin-9 showed no statistically significant correlations with the measured immune-cell densities and was not an independent prognostic factor for overall survival [OS; hazard ratio (HR)=1.06, p=0.764] or disease-free survival (DFS; HR=1.16, p=0.626). In KRAS-mutant CRC, high Galectin-9 expression was associated with worse OS in univariate analysis (HR=1.85, p=0.047), but not after multivariate adjustment (HR=1.19, p=0.616).\n\nKRAS mutation, particularly KRAS-G12D, is associated with increased tumor Galectin-9 expression in CRC. Galectin-9 was not an independent prognostic factor. Its preferential elevation in KRAS-G12D tumors warrants exploratory evaluation as a potential immunotherapeutic target, although this association does not establish benefit from Galectin-9 blockade.",
       "topic": "galectin",
       "trigger": "schedule",
-      "analyzed_at": "2026-12-31T18:11:20.430927+00:00"
-    },
-    {
-      "pmid": "43251003",
-      "title": "Single-cell analysis of a treatment-naïve adult IBD inception cohort identifies a Galectin-centred inflammatory module and Galectin-9 as a marker of disease activity.",
-      "authors": "Matthew Leipner, Peter Rimmer, Samantha Tull, Tariq H Iqbal, Daniel Regan-Komito, Asif J Iqbal, Alexandra Paun, Virginie Sandrin, Jenefa Begum, Adel Abo Mansour, Anella Saviano, Naveen Sharma et al.",
-      "journal": "Gastroenterology",
-      "pub_date": "2026 Dec 28",
-      "doi": "10.1053/j.gastro.2026.12.005",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43251003/",
-      "source_note": "PubMed abstract only (full PDF not openly available)",
-      "has_full_text": false,
-      "topic": "galectin",
-      "trigger": "schedule",
-      "analyzed_at": "2026-12-31T18:11:20.430927+00:00"
+      "analyzed_at": "2027-01-01T18:10:21.392043+00:00"
     },
     {
       "pmid": "43258534",
@@ -73,6 +59,35 @@
       "source_note": "Europe PMC full text",
       "has_full_text": true,
       "abstract": "To characterize tear proteome changes in male non-obese diabetic (NOD) mice with Sjögren's disease (SjD)-like autoimmune dacryoadenitis and determine whether identified tear proteins are associated with lacrimal gland (LG) pathogenesis.\n\nTears were collected from 14-week-old male NOD mice and age-matched male BALB/c controls and analyzed by tandem mass tag (TMT)-based liquid chromatography–tandem mass spectrometry (LC-MS/MS). Differentially expressed proteins (DEPs) were defined using adjusted P < 0.05 and absolute fold change > 1.5. Functional enrichment analysis was performed with Enrichr. Selected upregulated DEPs were further examined in tear and LG samples from independent mouse cohorts using western blotting, immunofluorescence, and reverse-transcription quantitative polymerase chain reaction (RT-qPCR).\n\nA total of 142 proteins were quantified across all tear samples. Hierarchical clustering and principal component analysis (PCA) separated NOD from BALB/c tear proteomes. Forty-one proteins were differentially expressed in NOD mouse tears (33 increased, eight decreased). Increased tear proteins were enriched in immune and inflammatory responses, secretory compartments, receptor for advanced glycation endproducts (RAGE) receptor binding, glutathione metabolism, oxidative stress, and redox regulation. S100A8/A9, glutathione S-transferase omega 1-1 (GSTO1-1), galectin-3 (Gal-3), and polymeric immunoglobulin receptor (pIgR)/secretory component (SC) were increased in both NOD mouse tears and LGs. In NOD LGs, increased S100A8/A9 was accompanied by elevated RAGE, whereas increased GSTO1-1 was associated with increased NOD-like receptor pyrin domain-containing protein 3 (NLRP3), cleaved caspase-1, cleaved gasdermin D, and cleaved IL-1β, as well as increased Il1b, Il18, and Il18r gene expression.\n\nMale NOD mouse tears contain disease-related proteins reflecting pathological changes in the LG including increased RAGE signaling, NLRP3 inflammasome activation, and altered epithelial transcytosis.",
+      "topic": "galectin",
+      "trigger": "schedule",
+      "analyzed_at": "2027-01-01T18:10:21.392043+00:00"
+    },
+    {
+      "pmid": "43263579",
+      "title": "LGALS3BP Associates With the CCT/TRiC Chaperonin Complex and Enhances Paclitaxel Sensitivity in Triple-negative Breast Cancer Cells.",
+      "authors": "Hyun Jeong Shim, Mi-Ra Park, Hyun Jin Bang, Hyeon-Jong Kim, Sung Yun Jung, Ik-Joo Chung, Sang-Hee Cho, Jun Eul Hwang, Dae-Hwan Kim",
+      "journal": "Cancer genomics & proteomics",
+      "pub_date": "2027",
+      "doi": "10.21873/cgp.20627",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43263579/",
+      "source_note": "PubMed abstract only (full PDF not openly available)",
+      "has_full_text": true,
+      "abstract": "Galectin-3-binding protein (LGALS3BP) has been implicated in cytoskeletal organization, but its relationship with paclitaxel sensitivity remains unclear. We characterized the LGALS3BP-associated protein network and examined its relevance to treatment response in triple-negative breast cancer (TNBC).\n\nLGALS3BP-associated proteins were identified by affinity purification-mass spectrometry in MDA-MB-231 cells and compared with the datasets from HEK293 and Hepa1c1c7 cells. Association with T-complex protein 1 subunit epsilon (CCT5) was assessed by reciprocal co-immunoprecipitation. Pretreatment tumor LGALS3BP expression and pathological response data were analyzed in 482 patients from the BrighTNess trial. Functional effects of LGALS3BP overexpression and knockdown were examined using viability, cell-cycle, and immunoblotting assays.\n\nThe analysis of the LGALS3BP-associated protein network in MDA-MB-231 cells showed at least 4-fold enrichment relative to both controls for 146 of 1,159 proteins, including seven subunits of the chaperonin containing T-complex protein 1 (CCT), also known as the T-complex protein 1 ring complex (TRiC). Comparative analysis identified 22 proteins shared across the three datasets, including all eight CCT/TRiC subunits. Reciprocal co-immunoprecipitation (co-IP) supported the LGALS3BP-CCT5 association. Pretreatment LGALS3BP expression was higher in tumors that achieved pathological complete response (pCR) following paclitaxel-containing chemotherapy (p=0.002). Responding tumors also showed enrichment of interferon-response gene sets. LGALS3BP overexpression enhanced paclitaxel-associated loss of viability, altered cell-cycle distribution, and increased caspase-3, caspase-7, and poly(ADP-ribose) polymerase (PARP) cleavage. Knockdown attenuated these cleavage responses.\n\nLGALS3BP recurrently associates with CCT/TRiC and enhances paclitaxel sensitivity in MDA-MB-231 cells. These findings support further investigation of the role of LGALS3BP in TNBC treatment response and of whether CCT/TRiC contributes to its effects.",
+      "topic": "galectin",
+      "trigger": "schedule",
+      "analyzed_at": "2027-01-01T18:10:21.392043+00:00"
+    },
+    {
+      "pmid": "43251003",
+      "title": "Single-cell analysis of a treatment-naïve adult IBD inception cohort identifies a Galectin-centred inflammatory module and Galectin-9 as a marker of disease activity.",
+      "authors": "Matthew Leipner, Peter Rimmer, Samantha Tull, Tariq H Iqbal, Daniel Regan-Komito, Asif J Iqbal, Alexandra Paun, Virginie Sandrin, Jenefa Begum, Adel Abo Mansour, Anella Saviano, Naveen Sharma et al.",
+      "journal": "Gastroenterology",
+      "pub_date": "2026 Dec 28",
+      "doi": "10.1053/j.gastro.2026.12.005",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43251003/",
+      "source_note": "PubMed abstract only (full PDF not openly available)",
+      "has_full_text": false,
       "topic": "galectin",
       "trigger": "schedule",
       "analyzed_at": "2026-12-31T18:11:20.430927+00:00"
